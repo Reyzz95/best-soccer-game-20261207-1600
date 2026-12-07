@@ -1,8 +1,12 @@
-# Harbor Cup
+# best-soccer-game-20261207-1600
 
-An original five-a-side canvas soccer game: blue Harbor FC meets red-orange Ember United in a two-minute waterfront derby. Move, pass, tackle and shoot while teammates find space and goalkeepers guard the nets. Original flat-shape graphics and synthesized WebAudio sounds; no libraries, assets, build step or game network requests.
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Reyzz95/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Reyzz95/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
-Run with Node 22:
+Harbor Cup is an original five-a-side canvas soccer game: blue Harbor FC meets red-orange Ember United in a two-minute waterfront derby. Move, pass, tackle and shoot while teammates find space and goalkeepers guard the nets.
+
+## Run it
 
 ```sh
 node serve.ts
@@ -27,3 +31,7 @@ Deterministic capture scenes: `?shot=start&seed=1`, `?shot=play&seed=1`, `?shot=
 `node --experimental-strip-types main.ts` copies the static game and screenshots into `MAKEFUN_OUTPUT_DIR` (default `/output`) and generates the dossier using the unchanged vendored make.fun library. Screenshot images must be supplied for a successful dossier; an empty screenshot directory is reported as a refusal.
 
 Created as an original entry for make.fun. Code and visuals authored for Harbor Cup. MIT license; see LICENSE.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4jw1320n&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
